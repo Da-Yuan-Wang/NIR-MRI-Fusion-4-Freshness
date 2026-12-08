@@ -1,4 +1,4 @@
 # NIR-MRI-Fusion-4-Freshness
-For research article, Title: Multilevel multimodal sensor fusion of NIR spectra and low-field MRI images for fruit and vegetable freshness prediction
+For research article, Title: Intelligent freshness assessment of fruits and vegetables: Hierarchical multimodal sensor fusion of NIR spectra and low-field MRI images
 
-Copyright (C) 2025  Da-Yuan-Wang
+Copyright (C)  Da-Yuan-Wang
